@@ -1,0 +1,20 @@
+<html>
+  <head>
+    <title>My Mini Website</title>
+  </head>
+  <body>
+    <h1>Video Games</h1>
+
+    <p>
+      This site is about video games and why they are fun and popular around the world.
+      Here is one cool fact: The video game industry makes more money than the movie
+      and music industries combined.
+    </p>
+
+    <a href="https://www.ign.com">Visit IGN for Gaming News</a>
+
+    <br><br>
+
+    <img src="photo.jpg" alt="A video game controller or gameplay scene" />
+  </body>
+</html>
